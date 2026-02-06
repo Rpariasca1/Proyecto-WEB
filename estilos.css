@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Georgia:wght@400;700&family=Roboto:wght@400;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f3f4f6;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s ease-in-out;
+    transform: translateY(0);
+    transition: transform 0.5s ease-in-out, background 0.5s, color 0.5s;
+    text-align: justify;
+}
+
+.container:hover {
+    transform: translateY(-10px);
+}
+
+h1, h2 {
+    font-family: 'Georgia', serif;
+    margin: 0;
+    padding: 10px 0;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #2c3e50;
+    animation: slideIn 0.5s ease-out;
+}
+
+h2 {
+    font-size: 1.5em;
+    color: #7f8c8d;
+    animation: slideIn 0.5s ease-out 0.2s;
+    animation-fill-mode: backwards;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 1.1em;
+    margin-top: 20px;
+    animation: fadeIn 1s ease-in-out 0.4s;
+    animation-fill-mode: backwards;
+}
+
+.dark-mode body {
+    background-color: #1e1e1e;
+    color: #f3f4f6;
+}
+
+.dark-mode .container {
+    background: #333;
+    color: #f3f4f6;
+}
+
+button {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background-color: #2c3e50;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #34495e;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 10px;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    h2 {
+        font-size: 1.2em;
+    }
+
+    p {
+        font-size: 1em;
+    }
+
+    button {
+        font-size: 0.9em;
+    }
+}
